@@ -1,0 +1,7 @@
+torch==2.8.0a0+34c6371d24.nvinternal
+dgl==2.5
+numpy==1.26.4
+tqdm==4.67.1
+transformers==5.9.0
+pillow==11.3.0
+pandas==2.2.3

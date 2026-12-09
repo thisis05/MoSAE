@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ## Raw Modality Embeddings
 
-Precomputed CLIP text and image embeddings used in the experiments are included. To obtain the raw modalities, refer to the official MAGB and MM-Graph benchmark releases cited in the paper.
+Precomputed CLIP text and image embeddings used in the experiments are included. To obtain the raw modalities, refer to the official [MAGB](https://github.com/sktsherlock/MAGB) and [MM-Graph benchmark](https://github.com/mm-graph-benchmark/mm-graph-benchmark) releases cited in the paper.
 
 After downloading the raw data, use the corresponding script to generate CLIP embeddings:
 
